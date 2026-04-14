@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>StudyAI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="sidebar">
+    <h2>StudyAI</h2>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="showPage('ai')">AI Tutor</button>
+  </div>
+
+  <div class="main">
+
+    <!-- DASHBOARD -->
+    <div id="dashboard">
+      <h1>Dashboard</h1>
+
+      <div class="card">
+        <input id="taskInput" placeholder="Enter homework...">
+        <button onclick="addTask()">Add Task</button>
+      </div>
+
+      <div id="taskList" class="card"></div>
+    </div>
+
+    <!-- AI TUTOR -->
+    <div id="ai" style="display:none;">
+      <h1>AI Tutor</h1>
+
+      <div class="chatbox" id="chatbox"></div>
+
+      <div class="chat-input">
+        <input id="userInput" placeholder="Ask anything...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
